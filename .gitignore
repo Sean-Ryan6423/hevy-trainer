@@ -1,0 +1,20 @@
+# Secrets. HEVY_API_KEY is unscoped full read/write on the Hevy account.
+.env
+.env.*
+!.env.example
+
+# Personal training and health data. Never commit.
+data/
+*.csv
+!**/*.example.csv
+
+# Filled-in personal versions of the committed templates.
+project-instructions.md
+CLAUDE.local.md
+
+node_modules/
+dist/
+.wrangler/
+
+# Local tooling, not published.
+scripts/
